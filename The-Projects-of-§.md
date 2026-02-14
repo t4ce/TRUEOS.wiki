@@ -1,11 +1,11 @@
-# # The Audio Instrument Project
+ # The Audio Instrument Project
 ****§**** mozard 
 
-# # The Game Project
+ # The Game Project
 ****§**** game 
 
-# # The AI Project
+ # The AI Project
 ****§**** ai 
 
-# # The Browser Project
+ # The Browser Project
 ****§**** surf
